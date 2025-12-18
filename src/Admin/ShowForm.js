@@ -90,7 +90,7 @@ const ShowForm = () => {
                 setLists({ ...lists, movieList: newMovies } )
             }
             catch(err){
-            alert("Failed to fetch movies")
+            // alert("Failed to fetch movies")
             }
             try{
                 const response = await axios.get("http://localhost:8080/city")
@@ -102,7 +102,7 @@ const ShowForm = () => {
                 setCityList(newCities)
               }
               catch(err){
-                alert("Failed to fetch cities")
+                // alert("Failed to fetch cities")
               }
         }
         fetchData();

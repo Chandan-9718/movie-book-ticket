@@ -21,7 +21,7 @@ const Actors = () => {
         // .then(response => response.json())
       }
       catch(err){
-        alert(err.message)
+        // alert(err.message)
       }
     }
     fetchData();

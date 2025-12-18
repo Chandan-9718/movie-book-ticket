@@ -71,7 +71,7 @@ function Navbar({ user, setUser, nav}) {
                 setCityList(newCities)
               }
               catch(err){
-                alert("Failed to fetch cities")
+                // alert("Failed to fetch cities")
               }
         }
         fetchData();
